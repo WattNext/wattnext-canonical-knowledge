@@ -20,7 +20,7 @@ WattNext builds [ViVo Pulse](https://wattnext.ai) - voice-first organizational d
 
 ## 13 Organizational Dimensions
 
-We organize organizational functioning across 13 dimensions, mapped to 134 indicators:
+We organize organizational functioning across 13 dimensions, mapped to 130+ indicators:
 
 ### Organizational Culture & Strategy (OCS)
 
@@ -100,7 +100,7 @@ We organize organizational functioning across 13 dimensions, mapped to 134 indic
 
 This knowledge base synthesizes:
 - **Organizational theory:** Burke-Litwin, McKinsey 7-S, Denison, Team Diagnostic Survey, Leadership Circle
-- **Diagnostic data:** Patterns from 134 organizational indicators measured across roles
+- **Diagnostic data:** Patterns from 130+ organizational indicators measured across roles
 - **Behavioral research:** Evidence on what actually predicts organizational performance
 - **System-level analysis:** Focus on structural causes, not individual blame
 
@@ -115,7 +115,7 @@ This knowledge base synthesizes:
 
 **ViVo Pulse** replaces slow consultant-led discovery and low-signal surveys with:
 - Anonymous voice interviews (richer, more candid than surveys)
-- Structured analysis across 13 dimensions and 134 indicators
+- Structured analysis across 13 dimensions and 130+ indicators
 - System-level insight delivered in 2-3 weeks
 
 We serve CEOs, CHROs, executive coaches, consultants, and investors who need credible, fast organizational intelligence.
@@ -157,4 +157,4 @@ This knowledge base is published under [CC BY-NC-SA 4.0](LICENSE.md).
 ---
 
 *Last updated: February 2026*
-*Questions: 157 | Dimensions: 13 | Indicators mapped: 134*
+*Questions: 157 | Dimensions: 13 | Indicators mapped: 130+*

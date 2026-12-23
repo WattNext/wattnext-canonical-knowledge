@@ -45,7 +45,7 @@ We'll discuss approach before you invest significant effort.
 
 ### For New Questions or Dimensions
 
-We're not currently accepting new questions or dimensions. The 157 questions map to our diagnostic framework (134 indicators across 13 dimensions).
+We're not currently accepting new questions or dimensions. The 157 questions map to our diagnostic framework (130+ indicators across 13 dimensions).
 
 If you believe a critical pattern is missing, open an issue describing:
 - What organizational pattern is missing
