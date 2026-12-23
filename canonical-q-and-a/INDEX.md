@@ -415,4 +415,4 @@ This index organizes all questions by dimension and topic area. Each question ma
 ---
 
 *Part of the [WattNext Organizational Intelligence Knowledge Base](../README.md)*
-*157 questions | 13 dimensions | 134 indicators mapped*
+*157 questions | 13 dimensions | 130+ indicators mapped*

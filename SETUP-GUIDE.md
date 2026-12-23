@@ -8,7 +8,7 @@ This guide walks you through converting the 157 Q&As across 13 dimensions into t
 
 **Content Files Created:**
 - 28 markdown files in `/mnt/outputs/` with blog posts, LinkedIn posts, Instagram carousels, and Q&As
-- 157 total Q&A pieces mapped to 134 organizational indicators
+- 157 total Q&A pieces mapped to 130+ organizational indicators
 - All content written in WattNext's sharp, behavioral voice
 
 **What Needs To Happen:**
@@ -92,7 +92,6 @@ reading_time: 6 min
 seo_title: "Why Strategies Fail in Execution | WattNext"
 meta_description: "Execution gaps occur when strategy remains aspirational. Learn the 5 system-level causes and how to fix them."
 canonical_url: "https://wattnext.ai/insights/what-causes-execution-gaps"
-related_indicators: [1, 4, 9, 10]
 ---
 
 # What causes execution gaps between strategy and day-to-day work?
@@ -144,13 +143,14 @@ Use `/mnt/outputs/strategic-alignment-blog.md` as source for patterns and insigh
 
 ## Step 4: Map Questions To Files
 
-Use the spreadsheet `/mnt/outputs/wattnext-qa-indicator-mapping.xlsx` to:
+Use the internal question mapping spreadsheet (not in this repo) to:
 - Get complete list of 157 questions
 - Map each to its dimension
-- Identify indicator numbers
 - See which are gap-fills vs directly mapped
 
 ## Step 5: Add Metadata & Frontmatter
+
+This repo is public. Never add indicator names, numbers or lists to any file here: the indicators are restricted IP. Dimension names are fine.
 
 For each Q&A file, add:
 
@@ -166,7 +166,6 @@ reading_time: 3-8 min
 seo_title: "SEO-optimized title with keywords"
 meta_description: "150-160 char description for search results"
 canonical_url: "https://wattnext.ai/insights/slug"
-related_indicators: [1, 4, 9] # from mapping spreadsheet
 ---
 ```
 

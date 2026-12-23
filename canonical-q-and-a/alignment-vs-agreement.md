@@ -8,7 +8,6 @@ reading_time: 4 min
 seo_title: "Alignment vs Agreement in Organizations | WattNext"
 meta_description: "Why leadership teams that agree on strategy often aren't aligned on execution. Learn the critical difference between conceptual agreement and operational alignment."
 canonical_url: "https://wattnext.ai"
-related_indicators: [1-14]
 ---
 
 # What's the difference between alignment and agreement?

@@ -8,7 +8,6 @@ reading_time: 7 min
 seo_title: "Why Leadership Teams Think They're Aligned When They're Not | WattNext"
 meta_description: "Leadership teams mistake agreement for alignment because organizational systems filter out dissent and leaders experience a polished version of reality. Learn the 5 mechanisms that create alignment illusions."
 canonical_url: "https://wattnext.ai"
-related_indicators: [1-14]
 ---
 
 # Why do leadership teams think they're aligned when they're not?
